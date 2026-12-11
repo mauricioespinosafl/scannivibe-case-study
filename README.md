@@ -196,6 +196,15 @@ My professional engagement with WorldFlow Tech concluded in July 2026.
 
 This case study documents my experience during that period and does not represent an assertion about the project's current commercial or production status.
 
+
+## Professional Recommendation
+
+A formal letter of recommendation was issued by the Co-Founder & CEO of WorldFlow Tech Ltd. on July 9, 2026.
+
+The recommendation acknowledges my contributions to backend development, platform stability, teamwork and professional responsibility during my involvement in ScanniVibe.
+
+The original recommendation letter is available upon request.
+
 ## About This Repository
 
 This repository is a professional experience case study.
